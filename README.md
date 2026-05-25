@@ -1,4 +1,4 @@
-[Uploading README (2).md…]()
+
 # Network Security DMZ Architecture Lab
 
 A flagship Cisco Packet Tracer lab implementing a full enterprise-grade network security architecture featuring a multi-zone DMZ, VLAN-segmented internal LAN, layered ACL enforcement, and static routing across a realistic three-tier topology.
