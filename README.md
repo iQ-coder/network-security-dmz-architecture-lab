@@ -223,7 +223,9 @@ Prevents the DMZ from initiating connections into the internal LAN.
 - **Extended ACLs** — port-level and protocol-level filtering
 - **ICMP handling** — explicit echo-reply permits required (established keyword is TCP-only)
 - **Principle of least privilege** — each department only has access to what it needs
-
+- **SSH hardening** — RSA 1024-bit keys, SSHv2 enforced on all devices, 
+  Telnet disabled via `transport input ssh`, local authentication via 
+  `login local`
 ---
 
 ## Tools Used
@@ -232,3 +234,9 @@ Prevents the DMZ from initiating connections into the internal LAN.
 - Cisco 2911 Routers
 - Cisco 3560-24PS Multilayer Switch
 - Cisco 2960-24TT Layer 2 Switches
+- ## Management Plane Security
+All network devices are hardened for remote management:
+- SSHv2 only — Telnet disabled on all VTY lines
+- Local authentication with encrypted credentials
+- RSA 1024-bit keys generated on all devices
+- `service password-encryption` enabled globally
