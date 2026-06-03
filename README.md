@@ -19,23 +19,7 @@ This project ties together concepts from all previous labs — VLANs, inter-VLAN
 
 ## Topology
 
-```
-Internet (PC-OUTSIDE)
-        |
-      R-ISP
-        | Se0/3/0 — Se0/3/0
-      R-EDGE
-        | Gig0/1              Gig0/2
-      DMZ-SW               R-INSIDE
-     /      \                  | Gig0/1
- WEB-Server  WEB-DB           MLS
- 172.16.1.20 172.16.1.10    /  |  \
-                         Fa0/2 Fa0/3 Fa0/4
-                           |     |      |
-                         SW-IT SW-STAFF INTERNAL-DB
-                           |    /    \   192.168.40.10
-                         PC-IT PC-HR  PC-SALES
-```
+![Topology](https://raw.githubusercontent.com/iQ-coder/network-security-dmz-architecture-lab/main/topology%20(2).png)
 
 ### Security Zones
 
